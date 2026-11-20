@@ -163,28 +163,37 @@
     "buzzko_trending_products_GjexL4": {
       "type": "buzzko-trending-products",
       "blocks": {
+        "product_ap7TfU": {
+          "type": "product",
+          "settings": {
+            "product": "marlboro-charms",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
+        "product_z8UhhA": {
+          "type": "product",
+          "settings": {
+            "product": "cherry-3d-charm",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
+        "product_zGQe4n": {
+          "type": "product",
+          "settings": {
+            "product": "11-11-charm",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
         "product_b6dWpp": {
           "type": "product",
           "settings": {
             "product": "mini-stand",
-            "variant_id": "",
-            "subtitle": "",
-            "border_color": "#f7cfcf"
-          }
-        },
-        "product_qTmgYA": {
-          "type": "product",
-          "settings": {
-            "product": "rolling-lighter",
-            "variant_id": "",
-            "subtitle": "",
-            "border_color": "#f7cfcf"
-          }
-        },
-        "product_fzFhJQ": {
-          "type": "product",
-          "settings": {
-            "product": "jaguar-lighter",
             "variant_id": "",
             "subtitle": "",
             "border_color": "#f7cfcf"
@@ -255,9 +264,10 @@
         }
       },
       "block_order": [
+        "product_ap7TfU",
+        "product_z8UhhA",
+        "product_zGQe4n",
         "product_b6dWpp",
-        "product_qTmgYA",
-        "product_fzFhJQ",
         "product_6MR4wA",
         "product_YQzXt8",
         "product_UyDmVU",
@@ -281,6 +291,33 @@
     "buzzko_trending_products_tUrNdx": {
       "type": "buzzko-trending-products",
       "blocks": {
+        "product_KjdQC8": {
+          "type": "product",
+          "settings": {
+            "product": "harry-potter-charm",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
+        "product_ymwWEd": {
+          "type": "product",
+          "settings": {
+            "product": "dog-paw",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
+        "product_r7UfXa": {
+          "type": "product",
+          "settings": {
+            "product": "evil-eye-keychain",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
         "product_jFzhbe": {
           "type": "product",
           "settings": {
@@ -294,24 +331,6 @@
           "type": "product",
           "settings": {
             "product": "thanos-spinner-keychains",
-            "variant_id": "",
-            "subtitle": "",
-            "border_color": "#f7cfcf"
-          }
-        },
-        "product_QGD7dE": {
-          "type": "product",
-          "settings": {
-            "product": "harley-davidson-lighter",
-            "variant_id": "",
-            "subtitle": "",
-            "border_color": "#f7cfcf"
-          }
-        },
-        "product_3pdHFq": {
-          "type": "product",
-          "settings": {
-            "product": "butterfly-charm",
             "variant_id": "",
             "subtitle": "",
             "border_color": "#f7cfcf"
@@ -355,10 +374,11 @@
         }
       },
       "block_order": [
+        "product_KjdQC8",
+        "product_ymwWEd",
+        "product_r7UfXa",
         "product_jFzhbe",
         "product_eeJkeD",
-        "product_QGD7dE",
-        "product_3pdHFq",
         "product_K8cFYW",
         "product_8GhHEQ",
         "product_gEBen9",
