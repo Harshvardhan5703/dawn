@@ -163,6 +163,15 @@
     "buzzko_trending_products_GjexL4": {
       "type": "buzzko-trending-products",
       "blocks": {
+        "product_pcbeen": {
+          "type": "product",
+          "settings": {
+            "product": "marlboro-jack-daniels-combo-charms",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
         "product_NQ6cGy": {
           "type": "product",
           "settings": {
@@ -264,6 +273,7 @@
         }
       },
       "block_order": [
+        "product_pcbeen",
         "product_NQ6cGy",
         "product_ap7TfU",
         "product_z8UhhA",
