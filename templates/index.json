@@ -301,6 +301,15 @@
     "buzzko_trending_products_tUrNdx": {
       "type": "buzzko-trending-products",
       "blocks": {
+        "product_n9qCpm": {
+          "type": "product",
+          "settings": {
+            "product": "ballantines-charm",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
         "product_KjdQC8": {
           "type": "product",
           "settings": {
@@ -355,15 +364,6 @@
             "border_color": "#f7cfcf"
           }
         },
-        "product_8GhHEQ": {
-          "type": "product",
-          "settings": {
-            "product": "diet-coke-charm",
-            "variant_id": "",
-            "subtitle": "",
-            "border_color": "#f7cfcf"
-          }
-        },
         "product_gEBen9": {
           "type": "product",
           "settings": {
@@ -384,13 +384,13 @@
         }
       },
       "block_order": [
+        "product_n9qCpm",
         "product_KjdQC8",
         "product_ymwWEd",
         "product_r7UfXa",
         "product_jFzhbe",
         "product_eeJkeD",
         "product_K8cFYW",
-        "product_8GhHEQ",
         "product_gEBen9",
         "product_GBmKJ3"
       ],
