@@ -163,6 +163,15 @@
     "buzzko_trending_products_GjexL4": {
       "type": "buzzko-trending-products",
       "blocks": {
+        "product_rBwKEf": {
+          "type": "product",
+          "settings": {
+            "product": "silver-diet-coke-charm",
+            "variant_id": "",
+            "subtitle": "",
+            "border_color": "#f7cfcf"
+          }
+        },
         "product_pcbeen": {
           "type": "product",
           "settings": {
@@ -235,15 +244,6 @@
             "border_color": "#f7cfcf"
           }
         },
-        "product_UyDmVU": {
-          "type": "product",
-          "settings": {
-            "product": "diet-coke-charm",
-            "variant_id": "",
-            "subtitle": "",
-            "border_color": "#f7cfcf"
-          }
-        },
         "product_paGqH6": {
           "type": "product",
           "settings": {
@@ -273,6 +273,7 @@
         }
       },
       "block_order": [
+        "product_rBwKEf",
         "product_pcbeen",
         "product_NQ6cGy",
         "product_ap7TfU",
@@ -281,7 +282,6 @@
         "product_b6dWpp",
         "product_6MR4wA",
         "product_YQzXt8",
-        "product_UyDmVU",
         "product_paGqH6",
         "product_MwTYyw",
         "product_qEgnGj"
